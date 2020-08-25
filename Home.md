@@ -43,8 +43,6 @@ Ways to mark a product as opened:
 - Tap on the CONSUME shortcut of Grocy in your app launcher (since Android 7.1) and continue as described previously.
 - Open the CONSUME page in the bottom drawer and fill out the form, then tap the OPEN icon in the bottom bar.
 
-<br />
-
 ## Planned features
 
 * Extended product edit form
